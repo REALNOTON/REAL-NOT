@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+node_modules/
+dist/
+frontend/.env
+backend/.env
+
+.pycache/
